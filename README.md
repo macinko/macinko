@@ -1,16 +1,22 @@
-## Hi there 👋
+# 极客的赛博空间
 
-<!--
-**macinko/macinko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+写 AI 工具、VPS 与自建服务、软硬件折腾的实操记录。原则是：只写自己跑通过的东西，把踩过的坑和真实数据一并写清楚。
 
-Here are some ideas to get you started:
+**博客 → [macin.top](https://macin.top)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 在写什么
+
+- **AI 工具实操**：ChatGPT / Gemini / Claude 的订阅、支付、接入与自动化，含国内可用的路径
+- **VPS 与自建服务**：分流规则、DNS 防泄漏、反向代理、监控，附实际延迟与成本
+- **软硬件折腾**：路由器、NAS、迷你主机、iOS 与 Android 的越狱和自动化
+- **金融工具**：跨境支付、虚拟卡、券商账户的可行性与风险边界
+
+## 一些入口
+
+- [全部文章](https://macin.top/archives/)
+- [按分类浏览](https://macin.top/categories/)
+- [本站的搭建过程](https://macin.top/posts/74f03e9b/)
+
+## 说明
+
+站内内容按实测写成，软件版本与界面会变，字段以你设备上的当前版本为准。涉及付费与账号的操作，请自行判断风险。
